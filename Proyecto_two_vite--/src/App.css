@@ -1,0 +1,131 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #111827; /* gris oscuro */
+  color: #e5e7eb; /* gris claro */
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* 👉 Centrado vertical */
+  align-items: center;      /* 👉 Centrado horizontal */
+  text-align: center;       /* 👉 Texto centrado */
+  min-height: 100vh;
+}
+
+/* Contenedor */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 👉 Centrado */
+  text-align: center;  /* 👉 Texto centrado */
+  max-width: 900px;
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #1f2937, #374151);
+  color: #f9fafb;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+header img {
+  width: 70px;
+  height: 70px;
+  margin-top: 10px;
+  border-radius: 50%;
+  border: 3px solid #4b5563;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+  width: 100%;
+}
+
+nav a {
+  color: #f3f4f6;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #60a5fa;
+}
+
+/* Secciones */
+main, section {
+  background: #1f2937;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  width: 100%;
+}
+
+h1, h2, h3 {
+  color: #93c5fd; /* azul suave */
+  margin-bottom: 12px;
+}
+
+p, li {
+  margin-bottom: 10px;
+  color: #d1d5db;
+}
+
+/* Extra info */
+.extra-info {
+  background: #374151;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.extra-info h2 {
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  background: #111827;
+  color: #9ca3af;
+  text-align: center;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: auto;
+  width: 100%;
+  font-size: 0.9rem;
+}
